@@ -1,0 +1,7 @@
+HostName,SampleTimeUtc,CpuPercent,MemoryPercent,DiskUsedPercent
+ahm-app-01.example.invalid,2026-12-11T19:10:00Z,42,68,74
+ahm-db-01.example.invalid,2026-12-11T19:10:00Z,91,83,89
+ahm-web-02.example.invalid,2026-12-11T19:10:00Z,63,94,91
+ahm-hv-01.example.invalid,2026-12-11T19:10:00Z,87,89,72
+ahm-mon-01.example.invalid,2026-12-11T19:10:00Z,51,58,96
+
