@@ -1,0 +1,9 @@
+GroupName,MemberName,MemberType,AccountEnabled,IsPrivilegedGroup
+Domain Admins,Alex Morgan,User,True,True
+Domain Admins,svc-backup@example.invalid,ServiceAccount,True,True
+Server Operators,Casey Shah,User,True,True
+Finance-Share-Read,Jamie Patel,User,False,False
+Finance-Share-Read,Robin Das,User,True,False
+Helpdesk-Level2,Sam Lee,User,True,False
+Helpdesk-Level2,svc-monitor@example.invalid,ServiceAccount,True,False
+
