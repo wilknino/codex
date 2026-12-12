@@ -1,0 +1,9 @@
+UserPrincipalName,DisplayName,AccountEnabled,Licenses
+ava.chen@example.invalid,Ava Chen,True,M365_BUSINESS_PREMIUM;POWER_BI_PRO
+liam.patel@example.invalid,Liam Patel,True,M365_BUSINESS_STANDARD
+noah.iyer@example.invalid,Noah Iyer,False,M365_BUSINESS_PREMIUM
+mia.shah@example.invalid,Mia Shah,True,M365_BUSINESS_PREMIUM;VISIO_PLAN_1
+zoe.das@example.invalid,Zoe Das,False,
+arjun.rao@example.invalid,Arjun Rao,True,M365_BUSINESS_STANDARD
+erin.kapoor@example.invalid,Erin Kapoor,True,
+
